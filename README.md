@@ -1,8 +1,8 @@
 # Java
 
-Java programlama dili öğrenme sürecimde (CSE 101 ve kişisel çalışmalarım kapsamında) yazdığım alıştırmalar, algoritmalar ve pratik uygulamalar.
+Exercises, algorithms, and practice programs written while learning Java (covering CSE 101 coursework and personal practice).
 
-## 📁 Klasör Yapısı
+## 📁 Project Structure
 
 ```text
 Java/
@@ -13,15 +13,15 @@ Java/
     └── CalculateDistance.java
 ```
 
-## 📌 Konular ve Uygulamalar
+## 📌 Topics & Programs
 
 ### 📂 `2d-arrays/`
-* **`ClassNotes.java`** — Kullanıcıdan alınan öğrenci ve sınav sayılarına göre 2 boyutlu not matrisi oluşturur; en başarılı öğrenciyi (satır ortalaması) ve en zor sınavı (sütun ortalaması) bulur.
-* **`CalculateDistance.java`** — 2 boyutlu koordinat matrisindeki istasyonlar arasında Öklid mesafesi hesaplayarak birbirine en yakın ve en uzak iki istasyonu bulur.
+* **`ClassNotes.java`** — Builds a dynamic 2D grade matrix from user input (students and exams), then finds the highest-averaging student (row-wise average) and the hardest exam (column-wise average).
+* **`CalculateDistance.java`** — Computes Euclidean distances between stations stored in a 2D coordinate matrix to find the closest and farthest pairs.
 
-## 🚀 Çalıştırma
+## 🚀 How to Run
 
-İlgili klasöre girip dosyayı derleyerek çalıştırabilirsiniz:
+Navigate into the topic folder, compile, and run:
 
 ```bash
 cd 2d-arrays
