@@ -67,9 +67,6 @@ public class BacteriaColony {
             }
          }
       }
-      if(count < 0){
-         count = 0;
-      }
       return count;  
    }
    
